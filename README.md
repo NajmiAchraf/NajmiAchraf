@@ -22,7 +22,7 @@ Previously **Quantum Software Engineer at UM6P** on the Toubkal Supercomputer. C
 
 | Project |  |
 | --- | --- |
-| **Quantify / Toubkal HPC** | QRAM quantum-circuit simulation frameworks in Python/Cirq, parallelised with MPI/multiprocessing and executed via SLURM on the Toubkal supercomputer — checkpointing, memory optimisation, benchmarking (UM6P, professional work) |
+| **[Quantify / Toubkal HPC](https://github.com/NajmiAchraf/quantify)** | QRAM quantum-circuit simulation frameworks in Python/Cirq, parallelised with MPI/multiprocessing and executed via SLURM on the Toubkal supercomputer — checkpointing, memory optimisation, benchmarking (UM6P, professional work) |
 | **[Webserv](https://github.com/NajmiAchraf/Webserv)** | HTTP/1.1 server from scratch in C++ — TCP/IP sockets, routing, non-blocking I/O with `epoll` |
 | **[Inception-of-Things](https://github.com/NajmiAchraf/anajmi_IOT)** | Multi-node K3d cluster with ArgoCD GitOps CI/CD |
 | **[Inception](https://github.com/NajmiAchraf/Inception)** | Containerised LEMP stack from scratch on Alpine Linux — NGINX, SSL/TLS, MariaDB |
