@@ -1,162 +1,91 @@
-# 👋 Hi, I'm Achraf Najmi
+\<h1 align="center">Achraf Najmi\</h1>
 
-### Software Engineer | AI • HPC • Distributed Systems • Quantum Computing
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Systems+%26+Infrastructure;Linux+%7C+C%2FC%2B%2B+%7C+Python;High-Performance+Computing;From+Physics+to+Software+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=20\&duration=3000\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Software+Engineer;Systems+%26+Infrastructure;Linux+%7C+C%2FC%2B%2B+%7C+Python;High-Performance+Computing;From+Physics+to+Software+Engineering)" alt="Typing introduction"> \</p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/najmiachraf">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="LinkedIn" height="30">
-  </a>
-  &nbsp;
-  <a href="https://github.com/NajmiAchraf">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" alt="GitHub" height="30">
-  </a>
-  &nbsp;
-  <a href="https://stackoverflow.com/users/12854948">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/stackoverflow.svg" alt="Stack Overflow" height="30">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://bit.ly/NajmiAchraf](https://bit.ly/NajmiAchraf)">Portfolio\</a> ·   \<a href="[https://www.linkedin.com/in/najmiachraf](https://www.linkedin.com/in/najmiachraf)">LinkedIn\</a> ·   \<a href="mailto\:anajmi\@student.42lyon.fr">Email\</a> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Linux-Systems-181717?style=flat-square&logo=linux](https://img.shields.io/badge/Linux-Systems-181717?style=flat-square\&logo=linux)" alt="Linux">   \<img src="[https://img.shields.io/badge/C%20%2F%20C%2B%2B-Programming-00599C?style=flat-square&logo=cplusplus](https://img.shields.io/badge/C%20%2F%20C%2B%2B-Programming-00599C?style=flat-square\&logo=cplusplus)" alt="C and C++">   \<img src="[https://img.shields.io/badge/Python-Scientific%20Computing-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Scientific%20Computing-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/HPC-Computing-6A5ACD?style=flat-square](https://img.shields.io/badge/HPC-Computing-6A5ACD?style=flat-square)" alt="HPC"> \</p>
 
 ---
 
-## 🚀 About Me
+### `01 / whoami`
 
-I'm a software engineer passionate about building intelligent systems, scalable infrastructure, and performance-oriented software.
+I'm a software engineer with a background in physics, interested in understanding how software works beneath the surface.
 
-Currently completing an engineering degree after the 42/1337 curriculum, I have developed strong experience in software engineering, machine learning, Linux systems, cloud technologies, and high-performance computing.
+My path has taken me from physics and electronics into software engineering, scientific computing, quantum computing and systems development.
 
-Previously worked as a **Quantum Software Engineer** on the **Toubkal Supercomputer**, contributing to simulation workflows and large-scale computing environments. My interests span AI, distributed systems, scientific computing, and emerging technologies such as quantum computing.
+I enjoy exploring the layers that make computing possible: from memory management, operating systems and networking to distributed applications and high-performance computing.
 
-I enjoy solving complex technical challenges, optimizing performance, and turning ideas into reliable, scalable solutions.
+I value understanding the underlying mechanisms, experimenting with ideas and building things from the ground up.
 
----
+Currently continuing my software engineering journey at **42 Lyon**, following the curriculum I started at **1337 Morocco**.
 
-## 🔬 Areas of Interest
+### `02 / background`
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 🧠 LLMs, RAG & AI Agents
-* ⚡ High-Performance Computing (HPC)
-* ☁️ Cloud & DevOps
-* 🗄️ Data Engineering
-* 🌐 Distributed Systems
-* ⚛️ Quantum Computing
-* 🔓 Open Source Software
+```text
+PHYSICS
+  └── Mathematics, electronics, modelling and scientific thinking
+       |
+       v
+SOFTWARE ENGINEERING
+  └── Algorithms, systems programming, networking and architecture
+       |
+       v
+QUANTUM & SCIENTIFIC COMPUTING
+  └── QRAM simulation, quantum circuits and HPC
+       |
+       v
+SYSTEMS & SOFTWARE ENGINEERING
+  └── Linux, infrastructure, distributed systems and applications
+```
 
----
+### `03 / experience`
 
-## 🛠️ Tech Stack
+- [Quantum Software Engineer · UM6P](https://www.um6p.ma/)
+- [QRAM Research Internship · UM6P](https://www.um6p.ma/)
 
-### Languages
+### `04 / education`
 
-![Python](https://img.shields.io/badge/Python-Expert-blue)
-![C](https://img.shields.io/badge/C-Advanced-blue)
-![C++](https://img.shields.io/badge/C++-Advanced-blue)
-![SQL](https://img.shields.io/badge/SQL-Advanced-blue)
-![Bash](https://img.shields.io/badge/Bash-Advanced-blue)
+- **42 Lyon** · Software Engineering
+- **1337 Morocco** · 42 Network
+- **Université Hassan II de Casablanca** · Physics, Electronics
 
-### AI & Data
+### `05 / technical interests`
 
-![PyTorch](https://img.shields.io/badge/PyTorch-orange)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-orange)
-![Pandas](https://img.shields.io/badge/Pandas-orange)
-![NumPy](https://img.shields.io/badge/NumPy-orange)
-![LLMs](https://img.shields.io/badge/LLMs-green)
-![RAG](https://img.shields.io/badge/RAG-green)
+| Domain               | Topics                                          |
+| -------------------- | ----------------------------------------------- |
+| Systems              | C, C++, Linux, Unix, memory, processes          |
+| Infrastructure       | Docker, Linux administration, automation, HPC   |
+| Software             | Python, TypeScript, React, Next.js, NestJS      |
+| Networking           | TCP/IP, sockets, HTTP, distributed applications |
+| Scientific Computing | Numerical methods, simulation, NumPy, SymPy     |
+| Quantum Computing    | QRAM, quantum circuits, simulation              |
 
-### DevOps & Cloud
+### `06 / selected work`
 
-![Linux](https://img.shields.io/badge/Linux-black)
-![Docker](https://img.shields.io/badge/Docker-blue)
-![Git](https://img.shields.io/badge/Git-red)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab-CI%2FCD-orange)
+I use projects to explore concepts, understand technical foundations and turn ideas into working software.
 
-### Data Engineering
+Some of my work covers:
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue)
-![ETL](https://img.shields.io/badge/ETL-green)
-![Spark](https://img.shields.io/badge/Spark-orange)
-![PySpark](https://img.shields.io/badge/PySpark-orange)
+- **Systems programming:** Web servers, low-level programming and Linux.
+- **Infrastructure:** Containerization, deployment and system administration.
+- **Application development:** Backend services, real-time communication and full-stack applications.
+- **Scientific computing:** Mathematical tools, simulations and quantum computing experiments.
 
-### HPC & Scientific Computing
+\<p align="center">   \<a href="[https://github.com/NajmiAchraf?tab=repositories](https://github.com/NajmiAchraf?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore-My%20Repositories-238636?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-My%20Repositories-238636?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore repositories">   \</a> \</p>
 
-![SLURM](https://img.shields.io/badge/SLURM-red)
-![HPC](https://img.shields.io/badge/HPC-blue)
-![Scientific Computing](https://img.shields.io/badge/Scientific_Computing-green)
+### `07 / github activity`
 
----
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=NajmiAchraf&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com/?user=NajmiAchraf\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak"> \</p>
 
-## 💼 Experience Highlights
+### `08 / contribution graph`
 
-### Quantum Software Engineer
-
-* Worked on the Toubkal Supercomputer environment
-* Developed and optimized scientific simulation workflows
-* Contributed to large-scale computing infrastructure
-* Collaborated on quantum and high-performance computing projects
-
-### 42 / 1337 Curriculum
-
-Project-based software engineering education focused on:
-
-* Systems Programming
-* Algorithms & Data Structures
-* Network Programming
-* Operating Systems
-* Concurrent Programming
-* Software Architecture
-* Low-Level Development
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake-dark.svg)">     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake.svg)">     \<img src="[https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/NajmiAchraf/NajmiAchraf/output/github-contribution-grid-snake.svg)" alt="GitHub contribution snake animation">   \</picture> \</p>
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NajmiAchraf&show_icons=true&count_private=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NajmiAchraf&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NajmiAchraf" />
-</p>
-
----
-
-## 🚀 Featured Topics
-
-* Artificial Intelligence
-* Machine Learning
-* High-Performance Computing
-* Data Engineering
-* Quantum Computing
-* Cloud Infrastructure
-* Software Engineering
-
----
-
-## 🌱 Currently Learning
-
-* Agentic AI Systems
-* Advanced MLOps
-* Distributed AI Infrastructure
-* Quantum Machine Learning
-* Large Scale Data Systems
-
----
-
-## 📫 Reach Me
-
-* LinkedIn: https://www.linkedin.com/in/najmiachraf
-* GitHub: https://github.com/NajmiAchraf
-* Stack Overflow: https://stackoverflow.com/users/12854948
-
----
-
-<div align="center">
-
-### ⭐ If you find my projects useful, consider starring a repository.
-
-![](https://visitor-badge.laobi.icu/badge?page_id=NajmiAchraf.NajmiAchraf)
-
-</div>
+\<p align="center">
+&#x20; \<code>Understand the system. Engineer the solution.\</code>
+&#x20; \<br>\<br>
+&#x20; \<a href="[https://bit.ly/NajmiAchraf](https://bit.ly/NajmiAchraf)">najmi.dev · Portfolio\</a>
+\</p>
