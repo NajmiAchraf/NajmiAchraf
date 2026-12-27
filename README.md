@@ -119,5 +119,5 @@ My work spans systems programming, Linux infrastructure, networking, backend dev
 </p><p align="center">
   <strong>Understand the system. Engineer the solution.</strong>
   <br><br>
-  <a href="https://bit.ly/NajmiAchraf">Explore my portfolio →</a>
+  <a href="https://najmiachraf.github.io/">Explore my portfolio →</a>
 </p>
